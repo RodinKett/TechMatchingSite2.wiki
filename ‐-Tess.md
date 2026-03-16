@@ -1,21 +1,21 @@
 de slimste
 
-# Ik ben bezig met:
-1. Connectie maken met de database
-2. Stijlblad afmaken
-3. Laatste schermen maken
-4. Kijken naar de code wat nodig is voor de matching (Carousel)
+# Feedback sessie 1
+## Waar ben ik mee bezig
+Ik ben bezig met:
+Het opzetten van het project en de structuur evenals het maken van de inlogschermen en register schermen.
 
-# Vragen voor feedback:
-1. Zijn de schermen duiedlijk?
-2. Is het kleurgebruik logisch?
-3. Wat valt jullie op?
-4. Zijn er vebeteringen?
+## Vragen en antwoorden
+* Wat zijn jullie meningen over het editen van het profiel.
+* Op wat voor manier kunnen we het editen van het profiel nog duidelijker maken.
 
-# Mijn vragen:
-1. Hoe kan ik het beste beginnen met code schrijven? Wat is mijn eerste stap?
-2. Is de verdeling van het werk eerlijk of valt er te veel overlap over bepaald werk? (Jada en ik)
-3. 
+## Team (individueel)
+* Hoe kan ik jullie het beste helpen als je vast loopt met code?
+* Als ik taken aanmaak in de project log hoe duidelijk moet ik deze maken?
+
+## Actie punten
+* Het maken van de planning en deze bijhouden.
+
 
 # Verbeteringen voor de app:
 
