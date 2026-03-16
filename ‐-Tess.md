@@ -16,9 +16,3 @@ Het opzetten van het project en de structuur evenals het maken van de inlogscher
 ## Actie punten
 * Het maken van de planning en deze bijhouden.
 
-
-# Verbeteringen voor de app:
-
-
-# Wat moet ik nog doen?:
-
