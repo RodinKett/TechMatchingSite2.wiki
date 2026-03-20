@@ -13,10 +13,11 @@ Ik ben bezig met:
 ## Team (individueel)
 * Hebben jullie nog vragen over stukken code die ik kan uitleggen?
 * Heb je hulp nodig met de footer Emilie?
-* Heb ik mezelf verbeterd vergeleken vorige weken?
+* Heb ik mezelf verbeterd vergeleken vorige weken? & kan ik het nog beter doen?
 
 ## Actie punten
-* 
+* Oude Wiki afbeeldingen toevoegen aan code en meer toevoegen aan de wiki
+* Projects sectie bijhouden
 
 
 # Feedback sessie 1
