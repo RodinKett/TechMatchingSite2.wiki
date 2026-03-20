@@ -28,3 +28,26 @@ Ik ben bezig met:
 
 ## Actie punten
 Wat ik moet gaan doen na de sessie
+
+# Feedback sessie 2
+## Waar ben ik mee bezig 
+Ik ben bezig met:
+- Loadingpage maken
+- Ik ben nog aan het kijken hoe ik een loading cirkel achter de auto plaats 
+- Hoe ik een overlay kan gaan maken
+
+## Vragen en antwoorden
+### Product
+- Is dit een duidelijke loading state?
+- Als er een cirkel achter komt is het dan duidelijker dat het een animatie is?
+
+### Team (individueel)
+- Zijn er nog dingen waarvan jullie denken dat ik dat ben vergeten om nog te doen? Dus een openliggende taak die jullie eigenlijk graag willen dat ik die oppak
+- Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?
+
+
+## Actie punten
+- Ik moet de sessie vast leggen van vorige week
+- Mijn laadpage afmaken
+- Leaderbord pagina half af hebben. 
+- Deze feedback sessie hier plaatsen 
