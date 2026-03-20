@@ -29,6 +29,16 @@ Ik ben bezig met:
 ## Actie punten
 Wat ik moet gaan doen na de sessie
 
+Feedback:
+- De onderkant van de nav bar is te druk
+- De nav bar iconen specifiek de vs en de home zijn nog onduidelijk
+- Letten op welke kleur je in de nav bar gebruikt, want te veel kleuren dan wordt het te druk
+- De balkjes bij de nav bar zijn te dik
+- Logo bovenin mag wat kleiner en anderen vinden het precies goed
+- Font is mooi en passend
+- Drifting laadscherm is wel het leukst
+- Stijl voelt illegaal en passend bij ons concept
+
 # Feedback sessie 2
 ## Waar ben ik mee bezig 
 Ik ben bezig met:
