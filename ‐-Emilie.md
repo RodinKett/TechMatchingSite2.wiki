@@ -31,8 +31,12 @@ Feedback 2:
 
 Feedback 3: 
 1. Waar kan ik meer rekening mee houden?
+-Niet te veel stressen over wat ik nog niet weet, gewoon beginnen
+-Werk ik kleine stappen nemen
 2. Zijn er dingen die jullie van mij verwachten dat ik niet doe?
+-Beginnen met coderen
 3. Zijn er dingen waar jullie hulp mee nodig hebben?
+-Hard feedback geven
 
 # Verbeteringen voor de app:
 Feedback 2:
