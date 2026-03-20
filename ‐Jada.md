@@ -54,10 +54,16 @@ Ik ben bezig met:
 
 ### Team (individueel)
 - Zijn er nog dingen waarvan jullie denken dat ik dat ben vergeten om nog te doen? Dus een openliggende taak die jullie eigenlijk graag willen dat ik die oppak
+Feedback van vorige week een foto van sturen.
+
 - Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?
+Je doet het goed, maar iets minder focussen op details (loading page cirkel.
+
 - Vergeleken met vorige week hoe doe ik het nu? 
-- Heb ik mezelf verbetert? 
+Gewoon goed, tevreden. Zelfde. Je bent wel lekker actief bezig.
+
 - Ga ik ergens op achteruit?
+Momenteel niet.
 
 
 ## Actie punten
