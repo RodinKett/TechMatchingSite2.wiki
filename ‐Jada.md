@@ -50,10 +50,14 @@ Ik ben bezig met:
 ### Product
 - Is dit een duidelijke loading state?
 - Als er een cirkel achter komt is het dan duidelijker dat het een animatie is?
+- Wat mis je nu nog op deze pagina?
 
 ### Team (individueel)
 - Zijn er nog dingen waarvan jullie denken dat ik dat ben vergeten om nog te doen? Dus een openliggende taak die jullie eigenlijk graag willen dat ik die oppak
 - Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?
+- Vergeleken met vorige week hoe doe ik het nu? 
+- Heb ik mezelf verbetert? 
+- Ga ik ergens op achteruit?
 
 
 ## Actie punten
