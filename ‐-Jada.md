@@ -71,3 +71,7 @@ Momenteel niet.
 - Mijn laadpage afmaken
 - Leaderbord pagina half af hebben. 
 - Deze feedback sessie hier plaatsen 
+
+
+Laadpagina:
+Ik heb geprobeerd bolletjes te maken en rook, maar de code werd mij te complex voor iets dat ook makkelijker kan. Als er meer tijd is dan kan ik het proberen toe te passen (opnieuw). Nu pas ik gewoon mijn feedback toe en hou ik het simpel, zodat ik door kan gaan naar het maken van de leaderbord.
