@@ -94,12 +94,29 @@ Ik ben bezig met:
 - Leaderbordpage Classementen op scherm krijgen
 
 ## Vragen en antwoorden
-### Product
+### Product 
+Leaderbord:
 - Welke pagina denk je dat dit is, en wat denk je dat je hier kan doen?
 - Wat mis je op deze pagina?
-- Hoe ervaar je devisuele stijl, kleur, iconen, fonts etc?
+- Hoe ervaar je de visuele stijl, kleur, iconen, fonts etc?
 - Zijn de labels duidelijk? Wat denk je dat elke label doet en of voor is?
 - Wat zou het classement aantrekkelijker maken?
 - Geeft het classement motivatie om meer te racen?
 
+Loadingpage:
+- Is het duidelijk waar je je nu bevindt?
+- Geeft deze pagina voldoende feedback over de voortgang?
+- Vindt je de stijl consistent met de rest van de pagina?
+- Wat zou je veranderen om het sterker te maken?
+
+Als dit af is, dan is deze v.t.p.
+Start laadscherm (splash screen):
+- Voelt dit scherm duidelijk, dat je weet wat je moet doen of dat er wat gaat gebeuren
+- Hoe was de eerste ervaring met dit scherm?
+- Zou je iets willen veranderen om het sterker te maken?
+
 ### Team (individueel)
+- Wat zou jij doen als je in mijn positie stond?
+- Welke feedback zou je mij geven die ik misschien nog niet eerder heb gehoord, maar wel nodig heb?
+- Wat moet ik blijven doen omdat het goed werkt en wat moet ik niet doen?
+- Zijn er taken waarbij jullie hulp bij nodig hebben?
