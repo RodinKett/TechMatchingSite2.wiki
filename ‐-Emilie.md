@@ -13,6 +13,11 @@ Feedback 3:
 3. beginnend css
 4. Nadenken ove hoe we het beste de data kunnen opslaan op opvragen
 
+Feedback 4: 
+1. css afmaken
+2. in en uit klappen van filters
+3. backend informatie halen 
+
 # Vragen voor feedback:
 Feedback 2:
 1. Zijn de schermen duiedlijk?
@@ -22,6 +27,10 @@ Feedback 2:
 
 Feedback 3:
 1.Zijn er nog dingen waar we rekening mee moeten houden? 
+
+Feedback4:
+1. Zijn onze filters goed?
+2. 
 
 # Mijn vragen:
 Feedback 2:
@@ -38,6 +47,11 @@ Feedback 3:
 3. Zijn er dingen waar jullie hulp mee nodig hebben?
 -Hard feedback geven
 
+Feedback 4:
+1. Waar kan ik meer rekening mee houden?
+2. Zijn er dingen die jullie van mij verwachten dat ik niet doe?
+3. Zijn e dingen waar jullie hulp mee nodig hebben?
+
 # Verbeteringen voor de app:
 Feedback 2:
 1. Wanneer je het account edit kan het veel beter een uitklapmenu zijn. Zit nu te vol.
@@ -51,6 +65,9 @@ Feedback 2:
 9. 
 
 Feedback 3:
+-
+
+Feedback 4:
 
 
 # Wat moet ik nog doen?:
@@ -58,3 +75,6 @@ feedback 3:
 1. Footer afmaken
 2. Html afmaken
 3. Data uit de database halen
+
+Feedback 4:
+
