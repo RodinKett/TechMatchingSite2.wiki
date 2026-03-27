@@ -16,3 +16,10 @@ Het opzetten van het project en de structuur evenals het maken van de inlogscher
 ## Actie punten
 * Het maken van de planning en deze bijhouden.
 
+# Feedback sessie 2
+Ik was niet aanwezig omdat ik ziek was
+
+# Feedback sessie 3
+* Welke benaming kunnen we het beste aanhouden voor de filter en het aanmaken van het account
+* Wat vinden jullie van de styling van het updaten van je account
+
