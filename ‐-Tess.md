@@ -20,6 +20,11 @@ Het opzetten van het project en de structuur evenals het maken van de inlogscher
 Ik was niet aanwezig omdat ik ziek was
 
 # Feedback sessie 3
+## Feedback vragen
 * Welke benaming kunnen we het beste aanhouden voor de filter en het aanmaken van het account
 * Wat vinden jullie van de styling van het updaten van je account
+
+## Team
+* Gebruik en let meer op pages
+* Zet meer tempo achter het werk
 
