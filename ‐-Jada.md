@@ -74,7 +74,8 @@ Momenteel niet.
 
 
 Laadpagina:
-Ik heb geprobeerd bolletjes te maken en rook, maar de code werd mij te complex voor iets dat ook makkelijker kan. Als er meer tijd is dan kan ik het proberen toe te passen (opnieuw). Nu pas ik gewoon mijn feedback toe en hou ik het simpel, zodat ik door kan gaan naar het maken van de leaderbord.
+- Ik heb geprobeerd bolletjes te maken en rook, maar de code werd mij te complex voor iets dat ook makkelijker kan. Als er meer tijd is dan kan ik het proberen toe te passen (opnieuw). 
+- Nu pas ik gewoon mijn feedback toe en hou ik het simpel, zodat ik door kan gaan naar het maken van de leaderbord.
 
 leaderbord pagina:
 - Veel problemen met span over beeld krijgen probleem: marging en padding
@@ -84,3 +85,21 @@ leaderbord pagina:
 
 Startscherm (Splashscreen):
 - Code van YouTube video bekeken en gebruikt als starterbase (nog verder uitwerken, dat het werkt)
+
+# Feedback sessie 3
+## Waar ben ik mee bezig 
+Ik ben bezig met:
+- Leaderbordpage classementen verbeteren
+- Leaderbordpage Rank code verbeteren
+- Leaderbordpage Classementen op scherm krijgen
+
+## Vragen en antwoorden
+### Product
+- Welke pagina denk je dat dit is, en wat denk je dat je hier kan doen?
+- Wat mis je op deze pagina?
+- Hoe ervaar je devisuele stijl, kleur, iconen, fonts etc?
+- Zijn de labels duidelijk? Wat denk je dat elke label doet en of voor is?
+- Wat zou het classement aantrekkelijker maken?
+- Geeft het classement motivatie om meer te racen?
+
+### Team (individueel)
