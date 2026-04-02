@@ -53,16 +53,16 @@ Ik ben bezig met:
 - Wat mis je nu nog op deze pagina?
 
 ### Team (individueel)
-- Zijn er nog dingen waarvan jullie denken dat ik dat ben vergeten om nog te doen? Dus een openliggende taak die jullie eigenlijk graag willen dat ik die oppak
+- **Zijn er nog dingen waarvan jullie denken dat ik dat ben vergeten om nog te doen? Dus een openliggende taak die jullie eigenlijk graag willen dat ik die oppak**
 Feedback van vorige week een foto van sturen.
 
-- Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?
+- **Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?**
 Je doet het goed, maar iets minder focussen op details (loading page cirkel.
 
-- Vergeleken met vorige week hoe doe ik het nu? 
+- **Vergeleken met vorige week hoe doe ik het nu? **
 Gewoon goed, tevreden. Zelfde. Je bent wel lekker actief bezig.
 
-- Ga ik ergens op achteruit?
+- **Ga ik ergens op achteruit?**
 Momenteel niet.
 
 
@@ -144,6 +144,12 @@ Waar ben ik mee bezig:
 - Ik ga het startscherm weghalen, aangezien het overbodig is
 - Auto animatie veranderen naar een progressbar, voor duidelijkheid en dan heeft het een betere functie
 - Leaderbord ga ik mooier maken, dat het duidelijk is, en de taal consistent.
+
+
+2e bezigheid:
+- Leaderbord verbeteren, de jij sectie is nog niet goed (geen punten, nogsteeds wins)
+- Css fixen, want de jij gedeelte is nu naast elkaar en het moet onderelkaar
+- Random math toevoegen, zodat de wins random zijn (zo is te zien dat het werkt)
 
 
 # Mijn bijdragen
