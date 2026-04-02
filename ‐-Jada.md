@@ -144,3 +144,16 @@ Waar ben ik mee bezig:
 - Ik ga het startscherm weghalen, aangezien het overbodig is
 - Auto animatie veranderen naar een progressbar, voor duidelijkheid en dan heeft het een betere functie
 - Leaderbord ga ik mooier maken, dat het duidelijk is, en de taal consistent.
+
+
+# Mijn bijdragen
+## Figma schermen
+Alle schermen die ik heb gemaakt:
+
+## Feature
+
+## Designrationale
+
+## Geholpen code
+
+## Wiki
