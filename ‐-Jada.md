@@ -120,3 +120,27 @@ Start laadscherm (splash screen):
 - Welke feedback zou je mij geven die ik misschien nog niet eerder heb gehoord, maar wel nodig heb?
 - Wat moet ik blijven doen omdat het goed werkt en wat moet ik niet doen?
 - Zijn er taken waarbij jullie hulp bij nodig hebben?
+
+Feedback:
+Startpagina
+- Startscherm duurt lang met laden
+- Heeft de startscherm een functie, zoals data ophalen? anders, vindt ik het overbodig
+- Ik zou de auto animatie eerder verwachten dan het startscherm
+
+Animatie:
+- Nog steeds niet echt te vreden met de auto animatie, aangezien het abstract is met iets specifieks
+
+Laadpagina:
+- De taal is niet consistent (loss, win, etc)
+- Het zou fijn zijn als je anderen mensen ook zou kunnen zien, van anderen klassementen
+- Het zou fijn zijn als je kan vergelijken met anderen
+- Een lijst met hoeveel punten je nodig hebt om te promoten naar de volgende rang, zou fijn zijn
+- Leaderbord en img naast elkaar voelt raar, vooral omdat de verhouding niet goed is, onder elkaar is beter
+- De rank voelt natuurlijk
+- Misschien de contrast van achtergrond een beetje laag? vergeleken met de top 3
+
+
+Waar ben ik mee bezig:
+- Ik ga het startscherm weghalen, aangezien het overbodig is
+- Auto animatie veranderen naar een progressbar, voor duidelijkheid en dan heeft het een betere functie
+- Leaderbord ga ik mooier maken, dat het duidelijk is, en de taal consistent.
