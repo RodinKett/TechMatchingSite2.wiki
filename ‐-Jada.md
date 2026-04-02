@@ -139,6 +139,18 @@ Laadpagina:
 - De rank voelt natuurlijk
 - Misschien de contrast van achtergrond een beetje laag? vergeleken met de top 3
 
+Waar ben ik mee bezig:
+- Ik ga het startscherm weghalen, aangezien het overbodig is
+- Auto animatie veranderen naar een progressbar, voor duidelijkheid en dan heeft het een betere functie
+- Leaderbord ga ik mooier maken, dat het duidelijk is, en de taal consistent.
+
+
+2e bezigheid:
+- Leaderbord verbeteren, de jij sectie is nog niet goed (geen punten, nogsteeds wins)
+- Css fixen, want de jij gedeelte is nu naast elkaar en het moet onderelkaar
+- Random math toevoegen, zodat de wins random zijn (zo is te zien dat het werkt)
+
+# # Feedback sessie 4 (test de doorlopen van de website)
 Feedback team:
 - Leeftijd 18+ is belangrijk ondanks jullie toch een illegale straatracer hebben
 - Geslacht heeft geen placeholder (geldt ook voor anderen filters en blokken)
@@ -158,18 +170,6 @@ Feedback team:
 - Boven in leaderbord of labels met gewonnen, verloren of zet pt achter de score, dus 150pt (punten)
 - Ranking mag groter (nmr 1, 2, etc)
 - Verhoudingen op leaderbord fixen
-
-Waar ben ik mee bezig:
-- Ik ga het startscherm weghalen, aangezien het overbodig is
-- Auto animatie veranderen naar een progressbar, voor duidelijkheid en dan heeft het een betere functie
-- Leaderbord ga ik mooier maken, dat het duidelijk is, en de taal consistent.
-
-
-2e bezigheid:
-- Leaderbord verbeteren, de jij sectie is nog niet goed (geen punten, nogsteeds wins)
-- Css fixen, want de jij gedeelte is nu naast elkaar en het moet onderelkaar
-- Random math toevoegen, zodat de wins random zijn (zo is te zien dat het werkt)
-
 
 # Mijn bijdragen
 ## Figma schermen
