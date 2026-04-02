@@ -59,7 +59,7 @@ Feedback van vorige week een foto van sturen.
 - **Hebben jullie nog feedback op mijn snelheid van werken? Dus waar ik op dit moment ben in coderen, moet dat sneller langzamer of andere opmerkingen?**
 Je doet het goed, maar iets minder focussen op details (loading page cirkel.
 
-- **Vergeleken met vorige week hoe doe ik het nu? **
+- **Vergeleken met vorige week hoe doe ik het nu?**
 Gewoon goed, tevreden. Zelfde. Je bent wel lekker actief bezig.
 
 - **Ga ik ergens op achteruit?** 
