@@ -139,6 +139,25 @@ Laadpagina:
 - De rank voelt natuurlijk
 - Misschien de contrast van achtergrond een beetje laag? vergeleken met de top 3
 
+Feedback team:
+- Leeftijd 18+ is belangrijk ondanks jullie toch een illegale straatracer hebben
+- Geslacht heeft geen placeholder (geldt ook voor anderen filters en blokken)
+- Wachtwoord geeft niet aan hoeveel tekens die nodig hebben
+- Specialisatie met een dropdown is beter dan als het open staat
+- Kan geen merk selecteren of voertuig (API probleempje, maar toch opgeschreven)
+- Aanvullende opmerkingen heeft geen place holder, en kan het best anders genoemd worden (mods)
+- Opmerkingen bij matchen kan het best (over mij) worden genoemd
+- Tekst onder de footer iconen kan handig zijn
+- Sticky is nice onder de match pagina (volgende en challenge)
+- Jaartal kan naar de - toe dus -10 en 2009 intypen
+- Apk -> PK
+- Is winrate nodig?
+- Mods heeft geen stickers (waren we van bewust)
+- Filter is nu inni minni
+- Kiezen tussen afgeronde cirkels of rechte hoeken, maar niet mixen
+- Boven in leaderbord of labels met gewonnen, verloren of zet pt achter de score, dus 150pt (punten)
+- Ranking mag groter (nmr 1, 2, etc)
+- Verhoudingen op leaderbord fixen
 
 Waar ben ik mee bezig:
 - Ik ga het startscherm weghalen, aangezien het overbodig is
