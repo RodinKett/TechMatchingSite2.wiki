@@ -62,7 +62,7 @@ Je doet het goed, maar iets minder focussen op details (loading page cirkel.
 - **Vergeleken met vorige week hoe doe ik het nu? **
 Gewoon goed, tevreden. Zelfde. Je bent wel lekker actief bezig.
 
-- **Ga ik ergens op achteruit?**
+- **Ga ik ergens op achteruit?** 
 Momenteel niet.
 
 
@@ -150,7 +150,7 @@ Waar ben ik mee bezig:
 - Css fixen, want de jij gedeelte is nu naast elkaar en het moet onderelkaar
 - Random math toevoegen, zodat de wins random zijn (zo is te zien dat het werkt)
 
-# # Feedback sessie 4 (test de doorlopen van de website)
+# Feedback sessie 4 (test de doorlopen van de website)
 Feedback team:
 - Leeftijd 18+ is belangrijk ondanks jullie toch een illegale straatracer hebben
 - Geslacht heeft geen placeholder (geldt ook voor anderen filters en blokken)
