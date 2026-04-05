@@ -172,13 +172,29 @@ Feedback team:
 - Verhoudingen op leaderbord fixen
 
 # Mijn bijdragen
+Tijdens dit project heb ik schermen ontworpen, gebrainstormd en mijn 2 main features uitgewerkt en geÏtereerd.
+
 ## Figma schermen
 Alle schermen die ik heb gemaakt:
+- Filterscherm
+- Leaderbord
 
 ## Feature
+- Leaderbord
+- Laadscherm
+
+Extra:
+- Error 404
+- Error 500
 
 ## Designrationale
+- Conceptualiseren en verbeelden
+- Evalueren
+- Proffessioneel en georganiseerd ontwerpen
+- Vakkundig en onderzoeken ontwerpen
+- Bronvermelding
 
 ## Geholpen code
+Ik heb Emilie geholpen met terminal issue, er was een klein probleempje met hoe de merge van dev naar haar branch ging. Met chatgpt en mijn eerdere ervaring met mijn branch updaten is het gelukt op te lossen.
 
 ## Wiki
