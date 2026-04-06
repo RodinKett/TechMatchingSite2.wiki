@@ -13,6 +13,46 @@ Hoe groot we de website willen maken vinden we nog lastig. We willen een chatfun
 
 
 ## Gebruikerseisen
+Inloggen:
+•	De gebruiker moet een account kunnen aanmaken met persoonlijke gegevens
+•	De gebruiker moet kunnen inloggen in hun eigen bestaande account
+•	De gebruiker moet gewaarschuwd worden welke gegevens fout bij het inloggen
+•	De gebruiker moet in controle zijn welke data hij of zij kan verwijderen en bewerken
+
+Profiel:
+•	De gebruiker moet zijn eigen profiel kunnen bekijken
+•	De gebruiker moet zijn eigen profiel kunnen bewerken
+•	De gebruiker moet een andere gebruikers informatie kunnen bekijken die de andere gebruiker heeft opgegeven
+
+Matchen en interactie
+•	De gebruiker moet een andere gebruiker kunnen zien en bepalen of die met de persoon wilt racen
+•	De gebruiker moet mensen kunnen accepteren of weigeren
+•	De gebruiker moet een verzoek kunnen accepteren of weigeren
+•	De gebruiker moet zijn oudere matches kunnen terug vinden
+
+Filteren
+•	De gebruiker moet kunnen filteren op data die hij heeft opgegeven tijdens het inloggen
+•	De gebruiker moet de filters kunnen toepassen en de juiste match gebaseerd op de filters kunnen vinden
+•	De gebruiker moet met 1 knop de filters kunnen weghalen
+•	De gebruiker moet zodra hij op de match pagina is een gepaste match vinden
+
+Leaderbord
+•	De gebruiker moet zijn voortgang kunnen bekijken
+•	De gebruiker moet de wins en losses kunnen bekijken van zichzelf en anderen
+•	De gebruiker moet zichzelf kunnen vergelijken met andere gebruikers
+•	De gebruiker moet weten in welk klassement hij zich in bevindt
+•	De gebruiker moet kunnen zien wat er nodig voor is om naar de volgende rang te gaan
+
+Chat en communicatie
+•	De gebruiker moet kunnen chatten met andere gebruikers
+•	De gebruiker moet oude gesprekken kunnen bekijken
+•	De gebruiker moet wedstrijdresultaten kunnen vastleggen in de chat
+•	De gebruiker moet kunnen zien of de resultaten zijn vastgelegd
+
+Overig:
+•	De gebruiker moet zich veilig voelen om de app te kunnen gebruiken
+•	De gebruiker moet in 1 oogopslag kunnen zien hoe de pagina’s navigatie te werk gaat
+•	De gebruiker moet kunnen zien welke acties belangrijk zijn
 
 
 ## Technische analyse 
@@ -20,11 +60,13 @@ Hoe groot we de website willen maken vinden we nog lastig. We willen een chatfun
 Door de gelimiteerde tijd hebben we keuzes moeten maken in welke aspecten van de site zullen worden uitgewerkt. Dit is de takenlijst voor elk teamlid. 
 
 Rodin doet: 
-1: De Chatfunctie tussen de gebruikers. 
-2: De Leaderboard voor alle gebruikers. 
+1: De Chatfunctie tussen de gebruikers
+2: De verzoeken die de gebruikers naar elkaar sturen
 
 Jada doet: 
-1: Filteren en Sorteren
+1: Leaderbord
+2: Loadingpage
+3: Error states (500, 404)
 
 Tess doet: 
 1: Login in
@@ -33,6 +75,7 @@ Tess doet:
 
 Emilie doet: 
 1: Matches
+2: Filteren
 
 ## API keuze 
 
