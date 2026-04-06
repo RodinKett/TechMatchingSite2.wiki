@@ -203,7 +203,21 @@ Ik heb Emilie geholpen met terminal issue, er was een klein probleempje met hoe 
 
 
 Dummy tekst:
+Wireflow:
 ![Wireflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/wireflow.svg)
 
+Screenflow:
 ![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Screenflow.png)
 
+Schermschetsen:
+![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
+
+![pagina schets 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-2.jpeg)
+
+![pagina schets 3](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-3.jpeg)
+
+![pagina schets 4](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-4.jpeg)
+
+![pagina schets 5](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-5.jpeg)
+
+![pagina schets 6](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-6.jpeg)
