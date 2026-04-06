@@ -203,5 +203,7 @@ Ik heb Emilie geholpen met terminal issue, er was een klein probleempje met hoe 
 
 
 Dummy tekst:
-![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
+![Wireflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/wireflow.svg)
+
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Screenflow.png)
 
