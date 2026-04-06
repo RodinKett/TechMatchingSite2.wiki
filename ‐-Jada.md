@@ -176,11 +176,14 @@ Tijdens dit project heb ik schermen ontworpen, gebrainstormd en mijn 2 main feat
 
 ## Figma schermen
 Alle schermen die ik heb gemaakt:
-- Filterscherm
-- Leaderbord
+### Filterscherm
+**Uitleg staat bij schermen realiseren, keuzes maken en bij vormgeving keuzes**
+### Leaderbord
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
 
 ## Feature
-- Leaderbord
+### Leaderbord
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-website-leaderbord.png)
 - Laadscherm
 
 Extra:
@@ -198,23 +201,26 @@ Extra:
 Ik heb Emilie geholpen met terminal issue, er was een klein probleempje met hoe de merge van dev naar haar branch ging. Met chatgpt en mijn eerdere ervaring met mijn branch updaten is het gelukt op te lossen.
 
 ## Wiki
+Conceptualiseren
+- Look and feel moodboards toegevoegd
+Jobstories
+- Gebruikers eisen toegevoegd
+- Technische analyse aangepast naar huidige situatie (wie wat doet)
+- Technische keuzes aangepast van leaderbord
+- Vormgevings keuzes onderin geplaatst na schetsen (eigen features, leaderbord, loadingpage en error states)
+- De pagina met schetsen gecopied van de jobstories en toegevoegd bij vormgevingskeuzes
+- Schermen realiseren van figma en code (eigen features)
 
-
-
-
-Dummy tekst:
-Wireflow:
-Om de basis neer te leggen voor welke pagina’s we nodig hebben en wat voor functies die moeten hebben om de gebruiker hun doel te laten behalen hebben we een wireflow gemaakt. Dit geeft ons inzicht om een goede indeling te maken van de schermen, welke elementen de schermen nodig hebben, en een consistente lay-out te maken voor de navigeren. Op deze manier konden we kijken of de schermen een logische volgorde hebben die op elkaar zijn afgestemd om de navigatie zo soepel mogelijk te maken.
+### Wireflow:
+Bij jobstories met onderbouwing
 ![Wireflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/wireflow.svg)
 
-Screenflow:
-Wij hebben een screenflow gemaakt om de ervaring van de gebruiker in kaart te brengen. Wij geven visueel weer hoe je door onze website kan navigeren en zo dus op de verschillende pagina’s terecht komt en welke functies de pagina bevat.
-Door de screenflow kunnen we laten zien welke stappen de gebruiker moet doorlopen om vanaf het begin tot het einde van de app te komen. Vanaf het inloggen, registreren tot het vinden van een match. Door de screenflow kunnen wij beter zien of de volgorde van de schermen kloppen, de navigatie logisch is en er misschien knelpunten liggen in de gebruikerservaring.
-
+### Screenflow:
+Bij jobstories met onderbouwing
 ![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Screenflow.png)
 
-Schermschetsen:
-Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
+## Schermschetsen:
+### Schetsen die ik heb gemaakt, en onderbouwing gegeven bij jobstories
 ![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
 
 ![pagina schets 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-2.jpeg)
