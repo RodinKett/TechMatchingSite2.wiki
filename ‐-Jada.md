@@ -198,3 +198,10 @@ Extra:
 Ik heb Emilie geholpen met terminal issue, er was een klein probleempje met hoe de merge van dev naar haar branch ging. Met chatgpt en mijn eerdere ervaring met mijn branch updaten is het gelukt op te lossen.
 
 ## Wiki
+
+
+
+
+Dummy tekst:
+![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
+
