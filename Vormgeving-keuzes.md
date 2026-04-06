@@ -40,11 +40,33 @@ Onderbauwen waarom
 
 ![figma leaderboard concepten 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-leaderboard-concepten-2.PNG)
 
+Leaderbord:
+- Voor het leaderbord hebben we de top 3 een andere kleur gegeven, zodat de hiërarchie tussen de top en andere spelers zichtbaar is. Op deze manier zijn de top 3 makkelijk te identificeren en te vergelijken. Ze zijn groter gemaakt dan de anderen om aandacht te trekken. 
+- De gebruiker zelf ziet zijn eigen rang als rood onderaan, zodat waar hij of zij ook staat de rang is altijd snel en makkelijk te vinden. Dit is voor gebruikersgemak en zodat de gebruiker zich snel kan vergelijken met wie hij maar wilt.
+- De lichte achtergrond kleur voor de normale spelers (onder top 3) is, zodat de nadruk blijft op de top spelers.
+Op deze manier houden we het gevoel van competitie en skills en blijft de hiërarchie duidelijk.
+
+
 ![figma leaderboard concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-leaderboard-concepten-1.PNG)
 
 ![figma laadschermconcepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-laadscherm-concepten-1.PNG)
+Loadingpage:
+Wij hebben een laadanimatie gemaakt dat bij onze stijl past, maar ook functioneel is voor de gebruiker.
+1e laadanimatie
+- Wij hebben de drift animatie gekozen om uit te werken. We gebruiken een auto die rond draait als signaal dat de pagina aan het laden is. 
+- De auto heeft een rode lijn achter zich aan gaan om de laadanimatie na te doen en de gebruiker een duidelijk idee te geven dat de pagina aan het laden is.
+
 
 ![figma horizontale startpagina concepten-1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-horizontale-startpagina-concepten-1.PNG)
 
 ![figma chatfunctie concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-chatfunctie-concepten-1.PNG)
  
+Error pagina’s:
+404
+-	Wij hebben gekozen voor een bord met wegwijzers. We gebruiken termen die te maken hebben met de weg en auto’s om in thema te blijven. 
+-	We gebruiken de verschillende kleuren in de tekst voor contrast om aandacht te trekken.
+-	De gebruiker weet wat er mogelijk mis is gegaan en wij hopen door een scherm te maken ervoor dat de gebruiker minder gefrustreerd raakt door de speelse stijl.
+
+500
+-	Hier laten we een motorlampje zien dat er iets mis is met de pagina (intern probleem) een soort metafoor visueel over te brengen op een simpele manier.
+-	Met de pagina willen we de gebruiker informeren en frustraties verminderen en of voorkomen net zoals bij de 404 pagina.
