@@ -134,5 +134,40 @@ Wanneer een gebruiker een match heeft afgerond door te kiezen wie er gewonnen he
 
 
 ## Wireflow
+![Wireflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/wireflow.svg)
+Om de basis neer te leggen voor welke pagina’s we nodig hebben en wat voor functies die moeten hebben om de gebruiker hun doel te laten behalen hebben we een wireflow gemaakt. Dit geeft ons inzicht om een goede indeling te maken van de schermen, welke elementen de schermen nodig hebben, en een consistente lay-out te maken voor de navigeren. Op deze manier konden we kijken of de schermen een logische volgorde hebben die op elkaar zijn afgestemd om de navigatie zo soepel mogelijk te maken.
+
 ## Schermschetsen
+Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
+![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
+- Een schuine streep om snelheid uit te stralen, zoals op verkeersborden een helling wordt aangegeven. We dachten na of we een afbeelding als achtergrond wilde gebruiken, om gelijk aan te geven dat het over auto’s gaat (look and feel overbrengen).
+- Voor registreren Een andere lay-out, om verschil aan te geven, zodat de gebruiker niet in de war raakt op welke pagina hij of zij is.
+- We weten wel dat het logo boven in komt en de navigatie onder. De content in het midden is dan het enige wat dan wordt aangepast
+
+
+![pagina schets 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-2.jpeg)
+- Voor de filterpagina hebben we inspiratie gehaald van spotify (profiel foto, naam en dan de drie puntjes om te editen)
+- Andere combinaties gebruikt, van webshops
+- Het belangrijke was om zo duidelijk mogelijk te laten zien dat er gefilterd kan worden, maar ook dat de filter makkelijk te begrijpen zijn hoe je ze moet gebruiken
+- Ook is de filters kunnen wijzigen belangrijk om simpel te houden, zodat de gebruiker niet gefrustreerd raakt
+
+
+![pagina schets 3](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-3.jpeg)
+- Afbeelding area waar je de persoon kan favorieten, en hun rang kan bekijken om persoonlijke data bij de afbeelding te plaatsen en de informatie over hun te scheiden met een lijn zodat het visueel makkelijk leest
+- We hebben nagedacht welke data we op de matching pagina willen zetten, omdat we de belangrijkste data als eerst willen tonen, en de gebruiker snelle toegang willen geven tot de informatie die zij nodig hebben
+- Ook hebben we nagedacht waar de positie van tekst komt, hoe de knoppen er uit komen te zien, voor nu hebben we wat ideeën die we gaan testen
+
+
+![pagina schets 4](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-4.jpeg)
+- Nagedacht over de aanvullende inloggegevens die we nodig gaan hebben, voor als je registreert, en hoe wij die data willen plaatsen op mobiel voor duidelijkheid
+
+![pagina schets 5](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-5.jpeg)
+- Duidelijkere variaties gemaakt met iets meer data
+
+![pagina schets 6](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-6.jpeg)
+- Het resultaat vastleggen voor de leaderbord hoe en wat (wij gaan dit later nog verder uitwerken)
+
 ## Screenflow
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Screenflow.png)
+Wij hebben een screenflow gemaakt om de ervaring van de gebruiker in kaart te brengen. Wij geven visueel weer hoe je door onze website kan navigeren en zo dus op de verschillende pagina’s terecht komt en welke functies de pagina bevat.
+Door de screenflow kunnen we laten zien welke stappen de gebruiker moet doorlopen om vanaf het begin tot het einde van de app te komen. Vanaf het inloggen, registreren tot het vinden van een match. Door de screenflow kunnen wij beter zien of de volgorde van de schermen kloppen, de navigatie logisch is en er misschien knelpunten liggen in de gebruikerservaring.
