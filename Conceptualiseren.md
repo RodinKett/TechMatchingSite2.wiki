@@ -41,8 +41,12 @@ Rode accenten: die snelheid, agressie en de racing-cultuur uitstraalt.
 Grote, stoere typografie: die een sportieve en krachtige uitstraling geeft.
 Achtergrond & Elementen: wat direct de link legt met de streetrace-wereld.
 Moderne UI-elementen zoals afgeronde knoppen en duidelijke invoervelden.
+![Moodboard styling](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-kleur.png)
 
 ### Feel
 Sportief en energiek: past goed bij de adrenaline van street racing.
 Stoer en competitief: door de kleuren, auto-beelden en het logo.
 Toegankelijk en simpel: duidelijk en niet te druk.
+
+![Moodboard App styling](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
+
