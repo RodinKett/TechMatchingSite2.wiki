@@ -9,6 +9,13 @@ We zijn gegaan voor een site op telefoon, racecoureurs nemen namelijk geen compu
 
 ## Pagina Schetsen
 
+### login
+ Schermen gemaakt
+definitieve schermen
+Onderbauwen waarom
+
+### Loading
+
 ![pagina schets 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-1.jpeg)
 
 ![pagina schets 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-2.jpeg)
