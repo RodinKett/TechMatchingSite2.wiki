@@ -127,4 +127,8 @@ Verder heb ik natuurlijk ook een rol gehad in het coderen zelf:
 2. Icon verandert kleur afhankelijk van bezochte pagina
 3.
 
+## Overig:
+Ik heb in die tussentijd mijn teamgenoten ook geholpen met probleem oplossing, feedback gevraagd, gekregen en toegepast. Onderzoek gedaan naar styling elementen. Zoveel vragen gestels als ik kon doen, gereflicteerd op deze periode met deze opdracht. 
+Natuurlijk in het begin van het process gebrainstomred, ideen opgezocht, kijken naar wat voor data er moet worden gevraagd aan de gebruikern etc.
+
 
