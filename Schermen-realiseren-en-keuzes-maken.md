@@ -37,18 +37,19 @@ Op deze manier willen we consistent blijven, maar ook laten weten dat we voor de
 ![website error](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 
 # Login & Register
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Tess-11.png)
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Tess-12.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-11.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_AfbeeldingenTess-12.png)
 
 Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en is het ons niet gelukt om de hoekjes alleen een border te geven.
 
 # Aanvullende informatie
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Tess-14.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-14.png)
 
 Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en is het ons niet gelukt om de hoekjes alleen een border te geven.
+wel hebben we de data van het formulier aangepast en het input zodat het er het beste bij past.
 
 # Update profiel
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Tess-13.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-13.png)
 
 Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en is het ons niet gelukt om de hoekjes alleen een border te geven. Ook heben we uit de feedback te horen gekregen om een arcordion te maken van en hebben diet toegepast om het gebruiksvriendelijker te maken.
 
