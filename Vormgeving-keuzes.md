@@ -77,6 +77,7 @@ Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
 ![figma horizontale startpagina concepten-1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-horizontale-startpagina-concepten-1.PNG)
 
 ![figma chatfunctie concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-chatfunctie-concepten-1.PNG)
+-	De chat functie wouden we zo simpel mogelijk houden, en zo direct mogelijk voor de gebruiker. We hebben een beetje gespeeld met de kleuren en wat het beste contrast zou zijn met de onderdelen en op dezelfde manier gekeken als bij de loading pages welke onze voorkeur had.
  
 Leaderbord:
 - Voor het leaderbord hebben we de top 3 een andere kleur gegeven, zodat de hiërarchie tussen de top en andere spelers zichtbaar is. Op deze manier zijn de top 3 makkelijk te identificeren en te vergelijken. Ze zijn groter gemaakt dan de anderen om aandacht te trekken. 
