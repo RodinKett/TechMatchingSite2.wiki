@@ -125,3 +125,7 @@ Error pagina’s:
 
 -	Dat hebben we vooral gedaan bij wat grotere acties, zoals; Log uit, er is een match, score updaten. Zo heeft de gebruiker een duidelijk idee van wat er aan de hand is
 
+![pop-ups](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Frame%208.png)
+- Voor het prfiel scherm hebben wij veel inspiratie gepakt uit andere variaties die wij hadden gemaakt voor het matchen. 
+- Deze schermen zijn bijn identiek en moeten goed overeen komen voor een goed consistente styling van de app.
+- De styling die wij hebben gekozen is scherm 5, deze is rustig, komt goed overeen met de matching pagina en alle informatie is duidelijk weergeven voor de gebruiker.
