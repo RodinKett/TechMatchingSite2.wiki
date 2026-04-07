@@ -71,10 +71,60 @@ Feedback 4:
 
 
 # Wat moet ik nog doen?:
+Feedback 1:
+1. Concept duidelijk hebben
+2. Goed kijken naar wat de gebruiker wilt
+3. Schermen afmaken
+
+feedback 2:
+1. Duidelijk maken wie wat doet
+2. schermen kiezen
+3. Beginnen met footer
+
 feedback 3:
 1. Footer afmaken
 2. Html afmaken
 3. Data uit de database halen
 
 Feedback 4:
+1. Alles werken maken
+2. Wiki aanvullen
+3. Footer nog aanpassen en header ook
+4. Spellingfouten checken
+5. Alles in het nederlands schrijven
+6. Routing afmaken
+
+
+# Wat heb ik allemaal gedaan?
+Ik heb in figma aan de styling gewerkt, dit kan zijn volledig uitgewerkt of variabelen gemaakt van wat mijn groepsgenoten hebben gemaakt
+## - Schermen figma; 
+1. Chat
+2. Matching
+3. Profiel
+4. Verzoeken
+5. Sommige pop-ups (Het is een match, visualisatie van notificatie)
+6. Styling van de tabs
+7. Laadschermen
+
+Verder heb ik natuurlijk ook een rol gehad in het coderen zelf:
+## - code:
+### Matching pagina
+1. Bijbehorende filter
+2. Kaart naar links en rechts
+3. Data ophalen uit de database ervoor
+4. profiel pagina zelf
+5. Eigen profiel kom je niet tegen tussen de gebruikers
+
+###  Profiel Pagina
+1. Profiel pagina zelf
+2. Overlay edit en log uit
+3. Knop edit naar de edit pagina
+4. Knop loguit naar login
+5. profiel kan alleen bekeken worden als je ingelogd bent anders naar login
+
+### Footer
+1. Routing naar de paginas 
+2. Icon verandert kleur afhankelijk van bezochte pagina
+3.
+
 
