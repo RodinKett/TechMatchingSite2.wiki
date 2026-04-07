@@ -178,28 +178,28 @@ Tijdens dit project heb ik schermen ontworpen, gebrainstormd en mijn 2 main feat
 ### **Uitleg staat bij schermen realiseren, keuzes maken en bij vormgeving keuzes**
 Alle schermen die ik heb gemaakt:
 ### Startscherm
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/eerste-versie.png)
+![Startpagina](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/eerste-versies.png)
 
 ### Filterscherm
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filterschermen.png)
+![Filterschermen](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filterschermen.png)
 
 ### Leaderbord
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
+![Leaderbord](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
+![Leaderborden](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderborden.png)
 
 ### Verzoeken
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/verzoeken.png)
+![Verzoeken](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/verzoeken.png)
 
 ## Feature
 ### Leaderbord
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-website-leaderbord.png)
+![Leaderbord](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-website-leaderbord.png)
 - Laadscherm
 
 Extra:
 - Error 404
 - Error 500
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-404.png)
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
+![404](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-404.png)
+![500](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 
 ## Designrationale
 - Conceptualiseren en verbeelden
@@ -245,5 +245,5 @@ Bij jobstories met onderbouwing
 ![pagina schets 6](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-6.jpeg)
 
 ## Moodboards
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
-![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-kleur.png)
+![Moodboard kleur](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-kleur.png)
+![Moodboard app(https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
