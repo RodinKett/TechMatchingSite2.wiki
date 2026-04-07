@@ -15,14 +15,14 @@ We zijn gegaan voor een site op telefoon, racecoureurs nemen namelijk geen compu
 
 Voor het maken van de login hebben we vele stylen geprobeerd en zijn uit eindelijk met het design hieronder door gegaan omdat wij het hier als groepje mee eens waren.
 
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-10.PNG)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-10.png)
 
 ### aanvullende informatie
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-7.PNG)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-7.png)
 Voor de aanvullende gegevens hdan wij besloten om de huidige styling van register door te nemen naar deze pagina om het consistent te houden wel hebben wij gekeken naar waar wij het logo wouden hebben staan en haden besloten om het in het midden te plaatsen.
 
 ### Update profiel
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-8.PNG)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-8.png)
 Voor het updaten van het profiel hebben we de algemeene styling doorvertaalt de volgende pagina's om het consistent te houden.
 
 ### Loading
