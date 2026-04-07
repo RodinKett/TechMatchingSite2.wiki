@@ -10,8 +10,8 @@ We zijn gegaan voor een site op telefoon, racecoureurs nemen namelijk geen compu
 ## Pagina Schetsen
 
 ### Login/Registreren
-![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-5.PNG)
-![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-6.PNG)
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-5.png)
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-6.png)
 
 Voor het maken van de login hebben we vele stylen geprobeerd en zijn uit eindelijk met het design hieronder door gegaan omdat wij het hier als groepje mee eens waren.
 
