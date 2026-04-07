@@ -59,7 +59,9 @@ Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en
 
 
 *Voor het matchen hebben we niet veel veranderd. We hebben de filter wat meer naar beneden gehaald omdat die knop dan makkelijker te bereiken is voor de gebruiker op een telefoon. Rang hebben wij weggehaald omdat we nu een ander punten systeem hebben zo die is niet meer nodig. Je profielen ook niet meer opslaan in favorieten sinds dat een rare functie is om te hebben wanneer je kaarten hebt die heen en weer gaan. Ook hebben wij de tabs met de filters weggehaald omdat ze onleesbaar waren.
-![profiel[](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/profiel-wiki.png](https://github.com/RodinKett/TechMatchingSite2/wiki/Vormgeving-keuzes/%5d(https:/github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/profiel-wiki.png))
+
+
+![profiel](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/profiel-wiki.png)
 *Voor het profiel hebben we weer de rank weggehaald omdat hij niet nodig is. Wat van de borders ook weggehaald voor meer rust in de pagina. En de naam van de gebruiker links gezet omdat dat professioneler over komt
 
 # log-uit
