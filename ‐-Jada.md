@@ -175,11 +175,20 @@ Feedback team:
 Tijdens dit project heb ik schermen ontworpen, gebrainstormd en mijn 2 main features uitgewerkt en geÏtereerd.
 
 ## Figma schermen
+### **Uitleg staat bij schermen realiseren, keuzes maken en bij vormgeving keuzes**
 Alle schermen die ik heb gemaakt:
+### Startscherm
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/eerste-versie.png)
+
 ### Filterscherm
-**Uitleg staat bij schermen realiseren, keuzes maken en bij vormgeving keuzes**
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filterschermen.png)
+
 ### Leaderbord
 ![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/leaderbord-figma.png)
+
+### Verzoeken
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/verzoeken.png)
 
 ## Feature
 ### Leaderbord
@@ -189,6 +198,8 @@ Alle schermen die ik heb gemaakt:
 Extra:
 - Error 404
 - Error 500
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-404.png)
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 
 ## Designrationale
 - Conceptualiseren en verbeelden
@@ -232,3 +243,7 @@ Bij jobstories met onderbouwing
 ![pagina schets 5](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-5.jpeg)
 
 ![pagina schets 6](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-6.jpeg)
+
+## Moodboards
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
+![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-kleur.png)
