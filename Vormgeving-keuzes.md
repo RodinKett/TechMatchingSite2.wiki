@@ -54,6 +54,10 @@ Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
 
 ![figma startpagina concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-startpagina-concepten-1.PNG)
 
+*Voor de styling van de hoofdpagina hebben we uitgebreid geëxperimenteerd met kleur en ontwerp. Samen met de inlogschermen hebben we meerdere variaties uitgewerkt, waarbij we het gevoel van racing centraal stelden: snelheid, contrast en harde lijnen.
+*Om dit gevoel te onderbouwen hebben we gekozen voor felle kleuren en scherpe visuele elementen die energie, beweging en spanning uitstralen. Na het maken van veel verschillende versies en het verzamelen van feedback hebben we besloten door te gaan met rood als accentkleur met een donkere achtergrond kleur voor het contrast. Rood staat voor passie, energie en kracht — eigenschappen die ook sterk verbonden zijn aan straatracen.
+
+
 ![figma matches concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-matches-concepten-1.PNG)
 
 ![figma leaderboard concepten 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-leaderboard-concepten-2.PNG)
