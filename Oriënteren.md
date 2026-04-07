@@ -56,6 +56,13 @@ Overig:
 
 
 ## Technische analyse 
+* EJS - voor het maken van de webpagina’s
+* Node.js - voor de backend
+* Express - om de server en routes te regelen
+* CSS - voor styling van de webpagina’s
+* Middleware en routing-logica - voor het uploaden van afbeeldingen met Multer, het toevoegen van sessiecontrole, en het opsplitsen van server.js voor een duidelijke structuur.
+* Statische bestanden - beheerd in de /static map
+Daarnaast worden npm gebruikt voor dependency management(librarys) en installatie van packages.
 
 Door de gelimiteerde tijd hebben we keuzes moeten maken in welke aspecten van de site zullen worden uitgewerkt. Dit is de takenlijst voor elk teamlid. 
 
