@@ -113,3 +113,10 @@ Error pagina’s:
 ![matching figma](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/matching-pagina.png)
 - Nadat wij een basis iddee hadden voor de matching pagina, moesten we variaties maken om te kijken naar wat goed echt een matching pagina aangeeft. 
 - Door elkaar om feedback te vragen voor de schermen zijn we uiteindelijk op scherm 7 gekomen. Visueel gezien leek deze door de borders het meest op kaar waarmee je kan swipen.
+
+![versus](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/versus.png)
+- Voor de gemaakt matches/ verzoeken/ favorieten hadden we verschillende tabs gemaakt. Om duidelijke te maken op welke tab de gebruiker zat verandert de tab van kleur. Ook hebben we gekeken naar de styling van die tabs naar wat het meet logisch zou zijn met de navigatie van de pagina.
+- Verder hebben we veel gekeken naar de layout van deze schermen, het was voor ons nog best onduidelijk wat we nou precies wouden laten zien aan de gebruiker.
+- Tijdens feedback rondes hebben wij veel feedback gekregen over waar de gebruiker nou werkelijk gebruik van gaat maken. Daarom is de favorieten functie weggehaald en hebben we de verzoeken functie een volledige pagina gegeven zodat de gebruiker niet te veel functies heeft op 1 scherm.
+-Dit houdt de paginas goed overzichtelijk voor de gebruiker.
+
