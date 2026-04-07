@@ -121,3 +121,7 @@ Error pagina’s:
 -Dit houdt de paginas goed overzichtelijk voor de gebruiker.
 
 ![pop-ups](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/pop-ups.png)
+-	Om feedback te geven aan de gebruikers hebben wij pop ups gebruikt. 
+
+-	Dat hebben we vooral gedaan bij wat grotere acties, zoals; Log uit, er is een match, score updaten. Zo heeft de gebruiker een duidelijk idee van wat er aan de hand is
+
