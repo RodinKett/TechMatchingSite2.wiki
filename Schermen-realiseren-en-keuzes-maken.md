@@ -70,7 +70,7 @@ Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en
 
 # filter
 
-![filter]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/log-uit.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filter.png))
+![filter]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filter.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filter.png))
 *Voor de filter hebben wij hem wat donkerder gehouden zodat het goed overgaat met de matching pagina zodat we een cosistent design hebben maar ook meer contrast met de filters zelf. We hebben ook de volgorde aangepast met de algemene filters bovenaan zodat de gebruiker metteen de belangrijke filters eerst ziet
 
 # edit-knop
