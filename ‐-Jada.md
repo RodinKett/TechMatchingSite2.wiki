@@ -193,7 +193,9 @@ Alle schermen die ik heb gemaakt:
 ## Feature
 ### Leaderbord
 ![Leaderbord](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-website-leaderbord.png)
+
 - Laadscherm
+![Laadscherm](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-laadpagina.png)
 
 Extra:
 - Error 404
