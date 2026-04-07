@@ -69,6 +69,11 @@ Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
 
 ![figma laadschermconcepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-laadscherm-concepten-1.PNG)
 
+-Voor de laadschermen wilden we iets maken dat visueel aansluit bij het thema racen. We hebben inspiratie gehaald uit de F1-website, standaard laadschermen en dingen waar wij zelf aan denken bij racen, zoals driften.
+-Dit hebben we vervolgens visueel verwerkt voor de gebruiker. Om een keuze te maken hebben we sterren gegeven aan het scherm dat het beste bij onze stijl paste.
+-We zijn uiteindelijk gegaan met de driftende auto. Het eerste waar je aan denkt bij straat racen is driften, en dat gevoel wilde we direct overbrengen.
+
+
 ![figma horizontale startpagina concepten-1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-horizontale-startpagina-concepten-1.PNG)
 
 ![figma chatfunctie concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-chatfunctie-concepten-1.PNG)
