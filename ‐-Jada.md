@@ -197,10 +197,10 @@ Alle schermen die ik heb gemaakt:
 ### Laadscherm
 ![Laadscherm](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-laadpagina.png)
 
-Extra:
 ### Error 404
-### Error 500
 ![404](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-404.png)
+
+### Error 500
 ![500](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 
 ## Designrationale
