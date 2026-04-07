@@ -53,3 +53,27 @@ wel hebben we de data van het formulier aangepast en het input zodat het er het 
 
 Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en is het ons niet gelukt om de hoekjes alleen een border te geven. Ook heben we uit de feedback te horen gekregen om een arcordion te maken van en hebben diet toegepast om het gebruiksvriendelijker te maken.
 
+
+![matching site [](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/matching-wiki.png))
+
+## matching
+*Voor het matchen hebben we niet veel veranderd. We hebben de filter wat meer naar beneden gehaald omdat die knop dan makkelijker te bereiken is voor de gebruiker op een telefoon. Rang hebben wij weggehaald omdat we nu een ander punten systeem hebben zo die is niet meer nodig. Je profielen ook niet meer opslaan in favorieten sinds dat een rare functie is om te hebben wanneer je kaarten hebt die heen en weer gaan. Ook hebben wij de tabs met de filters weggehaald omdat ze onleesbaar waren.
+![profiel[](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/profiel-wiki.png](https://github.com/RodinKett/TechMatchingSite2/wiki/Vormgeving-keuzes/%5d(https:/github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/profiel-wiki.png))
+*Voor het profiel hebben we weer de rank weggehaald omdat hij niet nodig is. Wat van de borders ook weggehaald voor meer rust in de pagina. En de naam van de gebruiker links gezet omdat dat professioneler over komt
+
+![log uit](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/log-uit.png)
+## log-uit
+*Voor het log uit scherm hebben we hem wat lichter gemaakt zodat het beter te zien is. En de glow erachter pakt de aandacht van de gebruiker omdat het opvalt. Voor de rest hebben wij het hetzelfde gehouden
+
+![filter]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/log-uit.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/filter.png))
+*Voor de filter hebben wij hem wat donkerder gehouden zodat het goed overgaat met de matching pagina zodat we een cosistent design hebben maar ook meer contrast met de filters zelf. We hebben ook de volgorde aangepast met de algemene filters bovenaan zodat de gebruiker metteen de belangrijke filters eerst ziet
+## filter
+![edit-knop]( https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/edit-profiel-knop.png)
+
+*Voor de edit knop hebben wij em zo simpel mogelijk gehouden voor de gebruiker, ook hebben wij de blur wat extra gedaan zodat je minder wordt afgeleid door de achtergrond.
+
+![edit-knop]( [https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/edit-profiel-knop.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/footer.png))
+## edit-knop
+*De footer icons hebben wij aangepast naar meer logische beelden, sinds uit de feedback kwam dat het niet duidelijk is wat wat is. Verder hebben we die borders weggehaald omdat uit de feedback bleek dat dat te druk was.
+
+
