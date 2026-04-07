@@ -14,3 +14,20 @@ We hebben veel nagedacht over de juiste navigatie voor de site. We hebben uitein
 3: De chat knop laat eerst een lijst zien van bestaande chats waar je in zit. Met rechts in de hoek de knop om naar verzoeken te gaan, beide die jij hebt gestuurd en gekregen. In de chat van gebruikers zelf kan je naar hun profiel gaan, met ze chatten over van alles, en een speciale chat sturen om een race te starten, waarbij beide gebruikers kunnen klikken op wie er gewonnen heeft. Wanneer beide gebruikers het met elkaar eens zijn zal deze chat niet meer kunnen veranderen. en komt er een punt voor de racer die gewonnen heeft. 
 
 4: De knop naar je eigen profiel laat eenzelfde soort pagina zien als wanneer je andere gebruikers bekijkt, maar nu kan je op de knop klikken om je eigen profiel te veranderen. 
+
+Vakkundig en onderzoekend ontwerpen
+
+# Security
+Voor dit project hebben we veel aandacht besteed aan de security van de applicatie en hiervoor verschillende methodes gebruikt:
+Sessies voor authenticatie – om te controleren of een gebruiker is ingelogd en zo alleen toegang te geven tot specifieke routes.
+Multer – voor het uploaden en opslaan van bestanden (in ons geval afbeeldingen) en om te controleren dat alleen afbeeldingen worden geüpload.
+Scheiding van routes en serverlogica – door routing te gebruiken hebben we de serverlogica gescheiden van de routes, wat zorgt voor een duidelijkere en veiligere structuur.
+Daarnaast hebben we ervoor gekozen geen slug te gebruiken. In plaats daarvan halen we de gebruiker uit de session, waardoor een slug voor identificatie van gebruikers niet nodig is.
+
+
+# Validatie en inputbescherming
+In de applicatie wordt input van gebruikers gecontroleerd voordat deze wordt verwerkt of opgeslagen. Dit helpt om fouten en misbruik te voorkomen.
+Inputvalidatie - gebruikersinvoer, zoals bij het inloggen of invullen van formulieren, wordt gecontroleerd zodat alleen geldige gegevens worden geaccepteerd. dit wordt gedaan door front-end en back-end validatie
+Foutmeldingen bij onjuiste invoer - gebruikers krijgen een melding wanneer ingevoerde gegevens niet correct zijn.
+Bescherming tegen verkeerde of ongewenste input - door invoer te controleren wordt voorkomen dat verkeerde data of schadelijke input in het systeem terechtkomt.
+Formuliercontrole - velden worden gecontroleerd voordat gegevens naar de server worden gestuurd of opgeslagen.
