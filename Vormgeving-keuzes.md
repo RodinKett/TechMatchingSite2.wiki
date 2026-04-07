@@ -120,3 +120,4 @@ Error pagina’s:
 - Tijdens feedback rondes hebben wij veel feedback gekregen over waar de gebruiker nou werkelijk gebruik van gaat maken. Daarom is de favorieten functie weggehaald en hebben we de verzoeken functie een volledige pagina gegeven zodat de gebruiker niet te veel functies heeft op 1 scherm.
 -Dit houdt de paginas goed overzichtelijk voor de gebruiker.
 
+![pop-ups](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/pop-ups.png)
