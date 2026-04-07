@@ -86,4 +86,10 @@ Emilie doet:
 
 ## API keuze 
 
-https://carapi.app/
+Wij hebben verschillende api’s vergeleken op basis van implementatie en welke gegevens wij hiervan konden ophalen en hebben het besluit genomen om  https://www.carqueryapi.com/ te gebruiken. 
+De voordelen hiervan waren dat hij alle informatie had die wij nodig hadden en je kon specifieke data ophalen op basis van jaartal en ook was een van de belangrijkste redenen dat je er geen account voor hoeft te maken. 
+
+Nou blijkt op het laatste moment dat de originele API die we hebben gekozen het niet meer doet, daardoor hebben we een nieuwe API op moeten zoeken.
+
+en hebben met kort vergelijken gekozen voor https://api-ninjas.com
+Helaas bevat deze api niet een grote hoeveelheid data om uit te kiezen maar heeft wel de specifieke data die wij nodig hebben voor ons project.
