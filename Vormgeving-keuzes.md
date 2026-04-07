@@ -109,3 +109,7 @@ Error pagina’s:
 -	Met de pagina willen we de gebruiker informeren en frustraties verminderen en of voorkomen net zoals bij de 404 pagina.
 ![figma error darkmode 500](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 ![figma error lightmode 500](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/lightmode-500.png)
+
+https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/matching-pagina.png
+- Nadat wij een basis iddee hadden voor de matching pagina, moesten we variaties maken om te kijken naar wat goed echt een matching pagina aangeeft. 
+- Door elkaar om feedback te vragen voor de schermen zijn we uiteindelijk op scherm 7 gekomen. Visueel gezien leek deze door de borders het meest op kaar waarmee je kan swipen.
