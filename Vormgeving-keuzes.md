@@ -50,12 +50,15 @@ Schetsen die we hebben gemaakt om de basis lay-out te bepalen van onze website
 
 ![figma startpagina concepten 3](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-startpagina-concepten-3.PNG)
 
-![figma startpagina concepten 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-startpagina-concepten-2.PNG)
-
 ![figma startpagina concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-startpagina-concepten-1.PNG)
 
 *Voor de styling van de hoofdpagina hebben we uitgebreid geëxperimenteerd met kleur en ontwerp. Samen met de inlogschermen hebben we meerdere variaties uitgewerkt, waarbij we het gevoel van racing centraal stelden: snelheid, contrast en harde lijnen.
 *Om dit gevoel te onderbouwen hebben we gekozen voor felle kleuren en scherpe visuele elementen die energie, beweging en spanning uitstralen. Na het maken van veel verschillende versies en het verzamelen van feedback hebben we besloten door te gaan met rood als accentkleur met een donkere achtergrond kleur voor het contrast. Rood staat voor passie, energie en kracht — eigenschappen die ook sterk verbonden zijn aan straatracen.
+
+![figma startpagina concepten 2](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-startpagina-concepten-2.PNG)
+Op dit punt hadden we een kleurvoorkeur bepaald, maar de pagina voelde nog niet dramatisch genoeg aan. Er was onvoldoende beweging en contrast. We overwogen eerst illustraties te gebruiken, maar die gaven het gewenste gevoel niet goed weer.
+Dat veranderde toen we begonnen met het maken van de cars-schermen. Deze gaven precies het dramatische gevoel dat we zochten — alsof je zelf aan het racen bent in de app. Het contrast met de rode accentkleur versterkt de spanning, en de afbeeldingen van auto's zorgen voor een directe visuele connectie met autoracen.
+
 
 
 ![figma matches concepten 1](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/figma-matches-concepten-1.PNG)
