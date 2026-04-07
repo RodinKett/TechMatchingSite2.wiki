@@ -31,3 +31,12 @@ Inputvalidatie - gebruikersinvoer, zoals bij het inloggen of invullen van formul
 Foutmeldingen bij onjuiste invoer - gebruikers krijgen een melding wanneer ingevoerde gegevens niet correct zijn.
 Bescherming tegen verkeerde of ongewenste input - door invoer te controleren wordt voorkomen dat verkeerde data of schadelijke input in het systeem terechtkomt.
 Formuliercontrole - velden worden gecontroleerd voordat gegevens naar de server worden gestuurd of opgeslagen.
+
+# Technische analyse 
+* EJS - voor het maken van de webpagina’s
+* Node.js - voor de backend
+* Express - om de server en routes te regelen
+* CSS - voor styling van de webpagina’s
+* Middleware en routing-logica - voor het uploaden van afbeeldingen met Multer, het toevoegen van sessiecontrole, en het opsplitsen van server.js voor een duidelijke structuur.
+* Statische bestanden - beheerd in de /static map
+Daarnaast worden npm gebruikt voor dependency management(librarys) en installatie van packages.
