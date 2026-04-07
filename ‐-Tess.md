@@ -87,3 +87,90 @@ Bij jobstories met onderbouwing
 ![pagina schets 3](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/pagina-schets-3.jpeg)
 
 
+***
+
+# Mijn bijdragen
+Tijdens dit project heb ik schermen ontworpen, gebrainstormd en me bezig gehouden met formulieren security en database evenals routing maar ook als suport voor het team aanfezien ik het meeste ervaring heb en ze goeed kon understeunen als ze fastliepen
+
+## Figma schermen
+Alle schermen die ik heb gemaakt:
+
+### Eerste consept (Ging niet door)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-1.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-2.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png)
+
+### Style bepalen
+![]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-5.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png))
+
+### login en register
+![]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-6.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png))
+
+### aanvullende gegevens
+![]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-7.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png))
+
+### updaten van het account
+![]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-8.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png))
+
+### Berichten scherm 
+![]([https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-9.png](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-3.png))
+
+
+## Feature
+De fratures waar ik aan gewerk heb zijn als volgd
+login
+Register
+Update account
+Validatie
+Routing
+Security
+Api
+Database
+
+## Designrationale
+* Security
+* Api
+* Validatie
+* Inleiding
+* Database
+* Technische keuzes
+
+## Geholpen code
+Ik heb Jada en Emilie veel geholpen met de code als er errors waren of om bij te springen met de styling van sommige elementen zoals de styling van select buttons of de styling van de leaderboard hoe breed de styling is en hoe consistent de ontwerpen zijn tot ons project
+
+## Wiki
+Home
+Afspraken
+Conceptualiseren 
+* Probleem
+* Oplossing
+* Doelgroep
+* Waarde van het idee
+* Functionaliteiten
+* Look en feel
+** Look
+** Feel
+
+Jobstories
+* Jobstories
+* Componenten
+
+Oriënteren
+*Technische analyse
+*Api Keuze
+*Technische keuzes
+*Validatie en input bescherming
+*Security
+*Technische analyse
+
+Schermen realiseren en keuzes maken
+*login
+*Register
+*Aanvulende informatie
+*Update account
+
+Vormgeving keuzes
+*login
+*Register
+*Aanvulende informatie
+*Update account
