@@ -9,10 +9,20 @@ We zijn gegaan voor een site op telefoon, racecoureurs nemen namelijk geen compu
 
 ## Pagina Schetsen
 
-### login
- Schermen gemaakt
-definitieve schermen
-Onderbauwen waarom
+### Login/Registreren
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-5.PNG)
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-6.PNG)
+Voor het maken van de login hebben we vele stylen geprobeerd en zijn uit eindelijk met het design hieronder door gegaan omdat wij het hier als groepje mee eens waren.
+
+????????????????
+
+### aanvullende informatie
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-7.PNG)
+Voor de aanvullende gegevens hdan wij besloten om de huidige styling van register door te nemen naar deze pagina om het consistent te houden wel hebben wij gekeken naar waar wij het logo wouden hebben staan en haden besloten om het in het midden te plaatsen.
+
+### Update profiel
+![](https://github.com/RodinKett/TechMatchingSite/blob/main/Wiki_Afbeeldingen/Tess-8.PNG)
+Voor het updaten van het profiel hebben we de algemeene styling doorvertaalt de volgende pagina's om het consistent te houden.
 
 ### Loading
 
