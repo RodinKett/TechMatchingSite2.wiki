@@ -38,7 +38,7 @@ Op deze manier willen we consistent blijven, maar ook laten weten dat we voor de
 
 # Login & Register
 ![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-11.png)
-![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_AfbeeldingenTess-12.png)
+![](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Tess-12.png)
 
 Het realiseren van het ontwerp ging goed alleen is het nieuwe logo toegevoegd en is het ons niet gelukt om de hoekjes alleen een border te geven.
 
