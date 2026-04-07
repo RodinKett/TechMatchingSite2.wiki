@@ -194,12 +194,12 @@ Alle schermen die ik heb gemaakt:
 ### Leaderbord
 ![Leaderbord](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-website-leaderbord.png)
 
-- Laadscherm
+### Laadscherm
 ![Laadscherm](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-laadpagina.png)
 
 Extra:
-- Error 404
-- Error 500
+### Error 404
+### Error 500
 ![404](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-404.png)
 ![500](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/darkmode-500.png)
 
@@ -225,11 +225,11 @@ Jobstories
 - Schermen realiseren van figma en code (eigen features)
 
 ### Wireflow:
-Bij jobstories met onderbouwing
+#### Bij jobstories met onderbouwing
 ![Wireflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/wireflow.svg)
 
 ### Screenflow:
-Bij jobstories met onderbouwing
+#### Bij jobstories met onderbouwing
 ![Screenflow](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/Screenflow.png)
 
 ## Schermschetsen:
@@ -248,4 +248,4 @@ Bij jobstories met onderbouwing
 
 ## Moodboards
 ![Moodboard kleur](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-kleur.png)
-![Moodboard app(https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
+![Moodboard app](https://github.com/RodinKett/TechMatchingSite2/blob/main/Wiki_Afbeeldingen/moodboard-appstyling.png)
